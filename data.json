@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Stonewall Inn",
+    "city": "Manhattan",
+    "country": "New York",
+    "lat": 40.7338,
+    "lng": -74.0022,
+    "image": "https://i.etsystatic.com/20405573/r/il/ce5074/4512578923/il_1588xN.4512578923_4jtf.jpg",
+    "etsy": "https://www.etsy.com/listing/713467067/stonewall-inn-manhattan-new-york-new?ref=shop_home_feat_1&sr_prefetch=1&pf_from=shop_home&frs=1&sts=1&logging_key=19933f6aee21d27bfe6b60dc944fdf84bfe511e5%3A713467067"
+  },
+  {
+    "title": "Guardians of Traffic",
+    "city": "Cleveland",
+    "country": "Ohio",
+    "lat": 41.487737,
+    "lng": -81.696104,
+    "image": "https://i.etsystatic.com/20405573/r/il/482eb6/4512057809/il_1588xN.4512057809_kvq8.jpg",
+    "etsy": "https://www.etsy.com/listing/972706679/guardians-of-traffic-cleveland-ohio?ref=shop_home_feat_2&sr_prefetch=1&pf_from=shop_home&frs=1&sts=1&logging_key=394c5ea40ca0b8240988bb12c48e4ea67a70d19e%3A972706679"
+  },
+  {
+    "title": "Radio City Music Hall",
+    "city": "New York",
+    "country": "New York",
+    "lat": 40.759812,
+    "lng": -73.979279,
+    "image": "https://i.etsystatic.com/20405573/r/il/43d4b0/7536222670/il_1588xN.7536222670_j1tk.jpg",
+    "etsy": "https://www.etsy.com/listing/4429843798/radio-city-music-hall-new-york-new-york?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_1&frs=1&sts=1&logging_key=03903c122c7d76f0dddc2b270ae6538e0dc762a9%3A4429843798"
+  },
+  {
+    "title": "Oberlin - College",
+    "city": "Peters Hall - Oberlin",
+    "country": "Ohio",
+    "lat": 41.295718,
+    "lng": -82.22157,
+    "image": "https://i.etsystatic.com/20405573/r/il/604553/7170100466/il_1588xN.7170100466_hwmc.jpg",
+    "etsy": "https://www.etsy.com/listing/4363705405/oberlin-college-peters-hall-oberlin-oh?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_3&frs=1&sts=1&logging_key=f9e566ec58316e59ac57fcf803a17691e5a60a7a%3A4363705405"
+  },
+  {
+    "title": "Little Gay Pub",
+    "city": "Washington",
+    "country": "DC",
+    "lat": 38.909517,
+    "lng": -77.027294,
+    "image": "https://i.etsystatic.com/20405573/r/il/e9171d/6735738399/il_1588xN.6735738399_nkkg.jpg",
+    "etsy": "https://www.etsy.com/listing/1727576877/little-gay-pub-washington-dc?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_23&frs=1&sts=1&logging_key=66bfef1511694272ae1e50128c77307874dffe32%3A1727576877"
+  },
+  {
+    "title": "Brandenburg Gate",
+    "city": "Berlin",
+    "country": "Germany ",
+    "lat": 52.51627,
+    "lng": 13.377703,
+    "image": "https://i.etsystatic.com/20405573/r/il/734ac3/6825251065/il_794xN.6825251065_x1ga.jpg",
+    "etsy": "https://www.etsy.com/listing/1886038196/brandenburg-gate-berlin-germany?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_19&frs=1&sts=1&logging_key=dc2f1a6513dc719233fd1a2aeb1226861b65a97c%3A1886038196"
+  },
+  {
+    "title": "Balmoral Hotel",
+    "city": "Edinburgh",
+    "country": "Scotland ",
+    "lat": 55.952838,
+    "lng": -3.189213,
+    "image": "https://i.etsystatic.com/20405573/r/il/7ba9aa/6757808522/il_794xN.6757808522_smka.jpg",
+    "etsy": "https://www.etsy.com/listing/1878750594/balmoral-hotel-edinburgh-scotland-uk?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_20&frs=1&sca=1&sts=1&logging_key=bf465555e0dc1e5a34ee6448d1dfcbe5ea290c32%3A1878750594"
+  }
+]
